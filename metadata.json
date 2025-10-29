@@ -1,0 +1,5 @@
+{
+  "name": "Tutor IA para Exámenes",
+  "description": "Sube una foto de una pregunta de examen o escríbela para obtener una solución detallada y paso a paso de la IA. Ideal para estudiar y prepararse para los parciales.",
+  "requestFramePermissions": []
+}
